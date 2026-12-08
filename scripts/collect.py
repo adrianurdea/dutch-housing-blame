@@ -2,7 +2,7 @@
 Arctic Shift API, one file per week (data/raw/<kind>/<subreddit>/<week>.jsonl.zst).
 
 Weeks that are already downloaded are skipped, so the script can be restarted.
-Example: python collect.py --start 2024-01-01 --end 2026-11-01
+Example: python scripts/collect.py --start 2024-01-01 --end 2026-11-01
 """
 
 import argparse

@@ -11,11 +11,10 @@ English-language communities blame different actors?
 ## Repository structure
 | Path | Contents |
 |---|---|
-| `notebooks/01_data_pipeline.ipynb` | Cleaning, pseudonymisation, housing filter, language detection |
-| `collect.py` | Data collection |
+| `notebooks/` | Analysis notebooks, one per part of the project |
+| `scripts/collect.py` | Data collection from the Arctic Shift API |
 | `scripts/score_tone.py` | Sentiment scoring of the housing comments |
-| `data/` | Datasets |
+| `requirements/` | Python dependencies (`base.txt`, exact versions in `lock.txt`, extra for sentiment in `sentiment.txt`) |
+| `data/` | Datasets (not in the repository) |
 | `annotation/` | Annotation codebook |
 | `figures/` | Figures |
-| `requirements.txt` | Python dependencies |
-| `requirements-sentiment.txt` | Extra dependencies for sentiment scoring |
