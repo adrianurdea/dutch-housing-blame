@@ -6,7 +6,8 @@ data/processed/*
 annotation/*
 !annotation/.gitkeep
 !annotation/codebook.md
-crawl.log
+*.log
+handover/
 
 .env
 *.salt
